@@ -1,0 +1,38 @@
+# --- BLOQUEIOS GERAIS DO GLPI ---
+/ajax/
+/bin/
+/config/
+/css/
+/dependency_injection/
+/front/
+/inc/
+/install/
+/lib/
+/locales/
+/public/
+/resources/
+/routes/
+/src/
+/templates/
+/vendor/
+/files/
+
+# Arquivos de raiz
+apirest
+CHANGELOG
+CONTRIBUTING
+index.php
+INSTALL
+LICENSE
+playwright.config
+README
+SECURITY
+SUPPORT
+version
+
+# --- REGRAS PARA PLUGINS ---
+# Ignora todos os plugins (os que já vêm no GLPI ou de terceiros)
+/plugins/*
+
+# ABRE EXCEÇÃO para o seu plugin específico
+!/plugins/tech_call/
